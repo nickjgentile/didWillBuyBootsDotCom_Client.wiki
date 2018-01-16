@@ -1,1 +1,1 @@
-Welcome to the didWillBuyBootsDotCom wiki!
+Please first read [Gitflow Standards](https://github.com/nickjgentile/didWillBuyBootsDotCom_Client/wiki/Git-Flow):
